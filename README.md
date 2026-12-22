@@ -40,8 +40,8 @@ flowchart LR
 Requires Python 3.10 or later.
 
 ```bash
-git clone https://github.com/Shaariff53/smart-email-sorter.git
-cd smart-email-sorter
+git clone https://github.com/Shaariff53/AI-Email-Classifier-Auto-Responder.git
+cd AI-Email-Classifier-Auto-Responder
 python3 -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
