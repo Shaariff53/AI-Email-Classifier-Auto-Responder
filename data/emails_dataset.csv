@@ -1,0 +1,151 @@
+text,label
+"What time do you open tomorrow?",Query
+"Can you tell me your store hours on weekends?",Query
+"How much does shipping cost for international orders?",Query
+"Do you offer student discounts on annual plans?",Query
+"Where can I find the user manual for my device?",Query
+"Is the blue jacket available in medium size?",Query
+"How do I reset my account password?",Query
+"Can I change my delivery address before the order ships?",Query
+"What payment methods do you accept?",Query
+"Do you have a branch in Islamabad?",Query
+"When will the new collection be restocked?",Query
+"How long does standard delivery usually take?",Query
+"Can I track my package using my order number?",Query
+"What is your return and exchange policy?",Query
+"Is there a warranty included with this laptop?",Query
+"How do I upgrade my subscription tier?",Query
+"Are your products gluten free and vegan?",Query
+"Could you send me the invoice for my last purchase?",Query
+"Do you provide bulk pricing for corporate orders?",Query
+"What are the system requirements for the software?",Query
+"Can I schedule a demo with your sales team?",Query
+"How do I cancel my newsletter subscription?",Query
+"Is gift wrapping available at checkout?",Query
+"Where is your customer service office located?",Query
+"Do you ship to remote areas?",Query
+"How many days does a refund take to process?",Query
+"Can I use two promo codes on the same order?",Query
+"What is the weight limit for free shipping?",Query
+"Are installation instructions included in the box?",Query
+"How can I update my billing phone number?",Query
+"Do you offer cash on delivery?",Query
+"What languages does your support team speak?",Query
+"Can I reserve an item online and pick it up in store?",Query
+"How do I link my loyalty card to my profile?",Query
+"What is the difference between the basic and pro plans?",Query
+"My order arrived damaged and the box was crushed, I want a refund.",Complaint
+"I received the wrong item in my package today.",Complaint
+"The product stopped working after just two days of use.",Complaint
+"Your customer support representative was rude on the phone.",Complaint
+"My delivery is five days late and nobody has updated me.",Complaint
+"I was overcharged on my credit card for my last order.",Complaint
+"The item quality is terrible and does not match the photos.",Complaint
+"I returned my order two weeks ago and still have not received my refund.",Complaint
+"Missing parts in the package I received yesterday.",Complaint
+"The app keeps crashing every time I try to open my profile.",Complaint
+"I am very disappointed with the poor packaging of my fragile item.",Complaint
+"Your website charged me twice for the exact same subscription.",Complaint
+"The shirt I ordered has a stain and a torn seam.",Complaint
+"Nobody replied to my previous two support tickets.",Complaint
+"The battery drains in one hour even though it is brand new.",Complaint
+"My food order arrived cold and half of it spilled in the bag.",Complaint
+"The discount code did not apply and I paid full price unfairly.",Complaint
+"I asked to cancel my plan last week but you still billed me.",Complaint
+"The technician missed the scheduled appointment without calling.",Complaint
+"The screen has dead pixels right out of the box.",Complaint
+"Your delivery driver left my parcel in the rain instead of the porch.",Complaint
+"I am unhappy with how slow and unhelpful the service has been.",Complaint
+"The shoes I received are two different sizes.",Complaint
+"My account was suspended without any explanation or warning.",Complaint
+"The headphones have a loud buzzing noise in the left ear.",Complaint
+"I paid for express shipping but it arrived like standard mail.",Complaint
+"The warranty claim process is frustrating and keeps rejecting my form.",Complaint
+"The furniture arrived with deep scratches on the tabletop.",Complaint
+"I keep getting spam emails even after unsubscribing multiple times.",Complaint
+"The product smells like chemicals and looks used.",Complaint
+"My parcel was marked delivered but nothing is at my door.",Complaint
+"The zipper broke the first time I tried to put on the coat.",Complaint
+"Your billing department made an error on my monthly statement.",Complaint
+"The checkout page froze and lost my cart items three times.",Complaint
+"I am dissatisfied with the repair job done on my phone.",Complaint
+"Payment failed during checkout, need help now!",Urgent
+"URGENT: My account was hacked and unauthorized charges are happening right now.",Urgent
+"The server is completely down and our entire team is locked out!",Urgent
+"Emergency: I accidentally transferred money to the wrong account, please stop it immediately.",Urgent
+"Critical bug in production: customers cannot log in at all.",Urgent
+"Help immediately! Someone changed my email and password on my account.",Urgent
+"Fraud alert: I see three unknown transactions on my card right now.",Urgent
+"Our website checkout is broken and we are losing orders every minute.",Urgent
+"Urgent: My flight is in two hours and my ticket confirmation is missing.",Urgent
+"Security breach suspected, please lock my account ASAP.",Urgent
+"My medical device order is stuck and I need it today urgently.",Urgent
+"Immediate assistance needed: double payment deducted and my bank account is overdrawn.",Urgent
+"System outage affecting all users, please escalate to engineering immediately.",Urgent
+"URGENT: Wrong delivery address on a high-value package about to ship in 10 minutes.",Urgent
+"I am locked out of my admin account before a live presentation.",Urgent
+"Please respond ASAP! My API key was leaked and needs immediate revocation.",Urgent
+"Emergency support required: database connection failing continuously.",Urgent
+"My card was charged $5000 by mistake, freeze the transaction now!",Urgent
+"Urgent request: deadline is in one hour and the portal is throwing 500 errors.",Urgent
+"Help now! My account shows suspicious login from another country.",Urgent
+"Critical issue: payroll export failed right before bank cutoff.",Urgent
+"Need immediate callback, my order for today's event has not dispatched.",Urgent
+"URGENT: Data loss after the latest update, need rollback immediately.",Urgent
+"My access token expired and production pipeline is halted.",Urgent
+"Please help right away, I cannot access my boarding pass at the airport.",Urgent
+"Emergency: fire alarm integration stopped sending alerts.",Urgent
+"Urgent: customer data is visible to other users, fix immediately!",Urgent
+"My wire transfer is stuck and the vendor will cancel our contract today.",Urgent
+"ASAP: Two-factor authentication codes are not arriving and I am locked out.",Urgent
+"Critical failure: payment gateway returning 502 error for all customers.",Urgent
+"Urgent: my prescription delivery was sent to the wrong city, need reroute now.",Urgent
+"Immediate action required: unauthorized admin user added to our workspace.",Urgent
+"Help! The live stream event starts in 15 minutes and dashboard won't load.",Urgent
+"Urgent escalation needed: our cloud storage became inaccessible.",Urgent
+"Payment declined repeatedly on an urgent renewal expiring tonight.",Urgent
+"What are your customer support hours?",Query
+"How do I check the status of my order?",Query
+"Can you tell me if this item is in stock?",Query
+"Where can I download the latest invoice?",Query
+"Do you offer free returns within 30 days?",Query
+"When will my package be shipped?",Query
+"What is the price of the pro subscription?",Query
+"How can I update my shipping address?",Query
+"Do you accept PayPal or bank transfer?",Query
+"Can I get a quote for 50 units?",Query
+"Where is my tracking number?",Query
+"How long is the warranty period?",Query
+"Is there a user guide available in PDF?",Query
+"What sizes are available for this jacket?",Query
+"Can I pick up my order from the store?",Query
+"My package arrived broken and I want a full refund.",Complaint
+"I am very unhappy with the damaged product I received.",Complaint
+"The item I ordered is defective and does not turn on.",Complaint
+"Still waiting for my refund after three weeks, unacceptable.",Complaint
+"Your delivery was late and the box was torn open.",Complaint
+"I received the wrong size and customer service ignored me.",Complaint
+"The product quality is poor and broke on the first day.",Complaint
+"You charged my card twice for one order, please refund.",Complaint
+"Missing accessories in the box I ordered last week.",Complaint
+"Very disappointed with the slow response to my complaint.",Complaint
+"The app crashes constantly and I lost all my saved work.",Complaint
+"My order has been stuck in transit for ten days with no update.",Complaint
+"The headphones stopped working after two days, want a replacement.",Complaint
+"I cancelled my subscription but you still billed my account.",Complaint
+"The service was terrible and the item arrived scratched.",Complaint
+"URGENT: Payment failed and my account is locked, need help now!",Urgent
+"Emergency: Unauthorized login detected on my account right now.",Urgent
+"Critical error: Our production server is down, need immediate help.",Urgent
+"Urgent: My card was charged by mistake, stop the transaction ASAP!",Urgent
+"Help immediately! I cannot access my ticket and flight is in 1 hour.",Urgent
+"ASAP: Security breach on our workspace, please lock account now.",Urgent
+"Urgent: System outage affecting all customers right now.",Urgent
+"Immediate help needed: wrong address on urgent order shipping in 5 minutes.",Urgent
+"Critical: Checkout is failing for all users, please fix immediately.",Urgent
+"URGENT: My account was compromised and password was changed.",Urgent
+"Emergency support needed: database is unreachable right now.",Urgent
+"Urgent: Wire transfer stuck and deadline is today at 5pm.",Urgent
+"Please respond ASAP! API keys exposed and need immediate reset.",Urgent
+"Critical failure: payment gateway down, losing orders every minute.",Urgent
+"Urgent: Locked out of admin panel before live demo, help now!",Urgent
